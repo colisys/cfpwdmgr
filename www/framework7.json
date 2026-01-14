@@ -1,0 +1,15 @@
+{
+  "type": ["web"],
+  "name": "Vault",
+  "framework": "vue",
+  "template": "blank",
+  "cssPreProcessor": "less",
+  "bundler": "vite",
+  "theming": {
+    "customColor": false,
+    "color": "#007aff",
+    "darkMode": false,
+    "iconFonts": true
+  },
+  "customBuild": false
+}
